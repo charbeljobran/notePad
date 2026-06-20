@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>notePad</title>
+</head>
+
+<body>
+    <div class="header">
+        <h1>notePad</h1>
+        <button id="openBtn">Add note</button>
+    </div>
+
+    <ul id="notesList" class="notes-list"></ul>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn">&times;</span>
+            <h2 id="modalTitle">New Note</h2>
+            <textarea id="note" placeholder="write your note"></textarea><br>
+            <button id="save">save</button>
+        </div>
+    </div>
+
+    <script src="test.js"></script>
+</body>
+
+</html>

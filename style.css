@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    margin: 0;
+    background: #f7f7f5;
+    color: #222;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 500px;
+    margin: 30px auto 20px;
+    padding: 0 20px;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+#openBtn,
+#save {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#openBtn:hover,
+#save:hover {
+    background: #444;
+}
+
+.notes-list {
+    list-style: none;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.note-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    background: white;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.note-item:hover {
+    background: #f0f0f0;
+}
+
+.note-preview {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.note-delete {
+    color: #aaa;
+    cursor: pointer;
+    padding-left: 12px;
+    font-size: 14px;
+}
+
+.note-delete:hover {
+    color: #e53e3e;
+}
+
+.empty-state {
+    color: #999;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    margin: 10px 0;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+}
+
+#closeBtn {
+    float: right;
+    cursor: pointer;
+    font-size: 24px;
+    color: #888;
+}
+
+#closeBtn:hover {
+    color: #222;
+}
